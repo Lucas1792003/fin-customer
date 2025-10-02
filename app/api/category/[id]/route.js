@@ -1,4 +1,4 @@
-import Category from "@/models/Category";
+import Category from "@/models/Customer";
 
 export async function GET(request, { params }) {
     const id = params.id;

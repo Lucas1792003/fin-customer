@@ -1,4 +1,4 @@
-import Category from "@/models/Category";
+import Category from "@/models/Customer";
 
 export async function GET(request) {
   // console.log('GET /api/category',request.nextUrl.searchParams.get("pno"))
